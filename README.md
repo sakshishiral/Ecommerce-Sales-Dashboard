@@ -1,6 +1,6 @@
 # Ecommerce-Sales-Dashboard
 Power BI dashboard analyzing e-commerce sales performance
-
+![Dashboard](Dashboard.png)
 ## Overview
 
 This project analyzes e-commerce sales data to uncover key business insights related to sales performance, customer behavior, and regional trends.
